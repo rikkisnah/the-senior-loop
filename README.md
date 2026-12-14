@@ -4,7 +4,7 @@
 
 By Rik Kisnah
 
-This is the companion site for the book. It holds the full code and the worksheets. The book itself is on Amazon: [Kindle eBook](https://www.amazon.com/dp/B0HTK9ML6F). A paperback is on the way.
+This is the companion site for the book. It holds the full code and the worksheets. The book itself is on Amazon: [Kindle eBook](https://www.amazon.com/dp/B0HTK9ML6F) and [paperback](https://www.amazon.com/dp/B0HW3X9PJ8).
 
 <img src="cover.jpg" alt="Cover of The Senior Loop" width="240">
 

@@ -102,7 +102,7 @@ Time aloud: 2:05
 
 ## The story-to-question map
 
-Write a story number in each cell. Every question needs two different stories, because the interviewer may say "give me another example". A story may appear in several rows. The rows are the twelve questions of Chapter 6, The questions you will be asked.
+Write a story number in each cell. Every question needs two different stories, because the interviewer may say "give me another example." A story may appear in several rows. The rows are the twelve questions of Chapter 6, The questions you will be asked.
 
 | Question | First story | Second story | Said aloud? |
 |---|---|---|---|
@@ -164,8 +164,8 @@ Record one story a day and listen once.
 
 | Listen for | Replace with |
 |---|---|
-| "we" | "I", plus one sentence on what others did |
-| "some", "kind of", "things" | The exact name or the number |
+| "we" | "I," plus one sentence on what others did |
+| "some," "kind of," "things" | The exact name or the number |
 | A sentence longer than one breath | Two sentences |
 | An ending that fades out | The result, then the offer to go deeper |
 
@@ -183,4 +183,4 @@ A week is enough for the first pass.
 | 6 | Every story once. Record the weakest and listen | 30 minutes |
 | 7 | The fact sheet aloud, then the two answers about you from Chapter 8. Then stop | 30 minutes |
 
-Do not ask an AI assistant to fill in the worksheet. It was not there, and the story will break at the second "why". Fill it in yourself, then ask it for the five hardest follow-up questions and answer them aloud.
+Do not ask an AI assistant to fill in the worksheet. It was not there, and the story will break at the second "why." Fill it in yourself, then ask it for the five hardest follow-up questions and answer them aloud.

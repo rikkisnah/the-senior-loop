@@ -33,7 +33,7 @@ Spend one hour this week on the method in Chapter 4, Preparing with AI, for pred
 
 A story you have only written is not prepared. Say each of the eight against a stopwatch until it lands at two minutes, then tell the ten-minute version once. Map the stories to the dozen questions in Chapter 6 and note any question with no story.
 
-Write and time your introduction, and your answer to "how do you use AI in your work?". Record one AI mock at the end of the week in which the interviewer opens with a cross-examination of your resume. Review it the next day with the three counts from Chapter 25.
+Write and time your introduction, and your answer to "how do you use AI in your work?" Record one AI mock at the end of the week in which the interviewer opens with a cross-examination of your resume. Review it the next day with the three counts from Chapter 25.
 
 ### Week 3: patterns
 
